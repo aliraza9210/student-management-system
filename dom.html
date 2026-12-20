@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher Signup</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="innernav">
+
+            <h1>Teacher Registration</h1>
+
+            <a href="signinpage.html">Sign In</a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="container">
+
+        <h2>Teacher Signup Form</h2>
+
+        <form id="teacherSignupForm">
+
+            <input type="text" id="name" placeholder="Enter Teacher Name">
+
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+            <button type="submit" id="submit">Signup</button>
+
+            <button type="reset" class="resetBtn">Reset</button>
+
+        </form>
+
+
+        <h2>Registered Teachers</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search teacher by name or email"
+        >
+
+        <div class="tableContainer">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                       
+                        <th>Teacher ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="table">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <script src="dom.js"></script>
+
+</body>
+
+</html>

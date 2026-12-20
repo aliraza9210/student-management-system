@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teacher Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+<!-- Navbar -->
+
+<nav class="navvbar">
+
+    <div class="innernav">
+
+        <h1 id="navh1">Welcome</h1>
+
+        <a href="signinpage.html" id="logoutBtn">Logout</a>
+
+    </div>
+
+</nav>
+
+
+<!-- Student Registration Form -->
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form id="studentForm">
+
+        <input
+            type="text"
+            id="studentname"
+            placeholder="Enter Student Name"
+        >
+
+        <input
+            type="email"
+            id="studentemail"
+            placeholder="Enter Student Email"
+        >
+
+        <input
+            type="text"
+            id="studentCourse"
+            placeholder="Enter Student Course"
+        >
+
+        <input
+            type="text"
+            id="studentRollno"
+            placeholder="Enter Student Roll Number"
+        >
+
+        <button type="submit" id="studentbutton">
+            Add Student
+        </button>
+
+        <button type="reset" class="resetBtn">
+            Reset
+        </button>
+
+    </form>
+
+
+    <!-- Student Records Table -->
+
+    <h2>Student Records</h2>
+
+    <div class="tableContainer">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Sr No.</th>
+
+                    <th>Student Name</th>
+
+                    <th>Email</th>
+
+                    <th>Course</th>
+
+                    <th>Roll Number</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="table2">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<!-- JavaScript -->
+
+<script src="dom.js"></script>
+
+</body>
+
+</html>
